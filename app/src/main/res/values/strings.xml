@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AVA JAVA IMC</string>
+    <string name="sistema_de_imc">Sistema de IMC</string>
+    <string name="digite_seu_nome">Digite seu nome</string>
+    <string name="digite_seu_peso">Digite seu peso</string>
+    <string name="digite_sua_altura">Digite sua altura</string>
+    <string name="calcular_imc">CALCULAR IMC</string>
+    <string name="resultado_aparecer_aqui">Resultado aparecerá aqui</string>
+</resources>
